@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 
-from blogs.features.comments.routers.comment import router as comments_router
+from blogs.features.comments.router import router as comments_router
 from blogs.features.posts.routers.post import router as posts_router
 from blogs.features.tags.routers.tags import router as tags_router
 from blogs.features.users.routers.user import router as users_router
